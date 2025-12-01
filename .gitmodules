@@ -1,0 +1,3 @@
+[submodule "sample_product_bom"]
+	path = sample_product_bom
+	url = https://github.com/fangupta/sample_product_bom.git
