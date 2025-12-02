@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.nice.wfm'
+println "commonA Version = ${component.modules.commonA.version}"
+version = "${component.modules.commonA.version}"
+
+repositories {
+    maven {
+        url = project.uri("http://10.234.45.51/repository/public-hcl")
+        allowInsecureProtocol = true
+        metadataSources {
+            mavenPom()
+            artifact()
+        }
+    }
+}
+
+println "Product Version = ${product.product.version}"
+println "Component Version = ${component.component.version}"
+println "App Component Version = ${product.components.app.version}"
+println "ComponentA Version = ${product.components.component_A.version}"
+
+ext.appVersion = product.components.app.version
+dependencies {
+    implementation "com.nice.wfm:kernel.commons:${appVersion}"
+    implementation "com.nice.wfm:services.impl:${appVersion}"
+}
+
+test {
+    useJUnitPlatform()
+}

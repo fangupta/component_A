@@ -1,0 +1,26 @@
+buildscript {
+    repositories {
+        mavenCentral()
+    }
+    dependencies {
+        classpath("org.codehaus.groovy:groovy-yaml:3.0.19")
+    }
+}
+
+import org.yaml.snakeyaml.Yaml
+
+def yaml = new Yaml()
+
+def productBom = yaml.load(file("sample_product_bom/bom.yml").text)
+def componentBom = yaml.load(file("bom.yml").text)
+
+println productBom
+println componentBom
+
+gradle.beforeProject { p ->
+    p.ext.product = productBom
+    p.ext.component = componentBom
+}
+
+include 'commonA'
+

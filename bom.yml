@@ -1,0 +1,26 @@
+# Sample component-level bom.yml (for e.g., the 'rcp' component)
+
+component:
+  name: component_A
+  version: 2.6.0.0-SNAPSHOT
+
+modules:
+  commonA:
+    version: 8.2.0.101-SNAPSHOT
+# Reference to the product BOM this component is aligned with
+#product_bom:
+#  version: 1.0.0
+#  file: bom.yml
+#
+## Direct dependencies for this component
+#dependencies:
+#  app:
+#    version: 2.6.0.0-SNAPSHOT
+#  component_B:
+#    version: 1.4.0.0
+#
+## Optional: Local overrides for development or testing
+#overrides:
+#  app:
+#    version: 4.5.0.LOCAL
+#    repository: ../app  # Local path for development
