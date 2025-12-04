@@ -6,7 +6,7 @@ component:
 
 modules:
   commonA:
-    version: 8.2.0.101-SNAPSHOT
+
 # Reference to the product BOM this component is aligned with
 #product_bom:
 #  version: 1.0.0

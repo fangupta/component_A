@@ -1,0 +1,14 @@
+plugins {
+    id 'buildlogic.java-conventions'
+}
+
+group = 'com.nice.wfm'
+version = 'unspecified'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    api "joda-time:joda-time"
+}

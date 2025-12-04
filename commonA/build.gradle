@@ -3,8 +3,8 @@ plugins {
 }
 
 group = 'com.nice.wfm'
-println "commonA Version = ${component.modules.commonA.version}"
-version = "${component.modules.commonA.version}"
+//println "commonA Version = ${component.modules.commonA.version}"
+//version = "${component.modules.commonA.version}"
 
 repositories {
     maven {

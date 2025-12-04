@@ -1,3 +1,8 @@
+pluginManagement {
+    // Include 'plugins build' to define convention plugins.
+    includeBuild('build-logic')
+}
+
 buildscript {
     repositories {
         mavenCentral()
@@ -23,4 +28,5 @@ gradle.beforeProject { p ->
 }
 
 include 'commonA'
+include 'kernelA'
 
